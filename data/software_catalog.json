@@ -1,0 +1,665 @@
+{
+  "version": "2.0.0",
+  "apps": [
+    {
+      "id": "unikey",
+      "name": "UniKey",
+      "category": "Bộ gõ & Phông chữ",
+      "winget_id": "PhamKimLong.UniKey",
+      "description": "Bộ gõ tiếng Việt phổ biến nhất trên Windows, chuẩn xác và nhẹ",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "evkey",
+      "name": "EVKey",
+      "category": "Bộ gõ & Phông chữ",
+      "winget_id": "EVKey.EVKey",
+      "description": "Bộ gõ tiếng Việt hiện đại tối ưu chống sót từ khi gõ game và phần mềm đồ họa",
+      "silent_supported": true,
+      "requires_admin": false,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "category": "Trình duyệt Web",
+      "winget_id": "Google.Chrome",
+      "description": "Trình duyệt web phổ biến nhất thế giới của Google",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "firefox",
+      "name": "Mozilla Firefox",
+      "category": "Trình duyệt Web",
+      "winget_id": "Mozilla.Firefox",
+      "description": "Trình duyệt mã nguồn mở bảo mật cao và tùy biến mạnh mẽ",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "coccoc",
+      "name": "Cốc Cốc",
+      "category": "Trình duyệt Web",
+      "winget_id": "CocCoc.CocCoc",
+      "description": "Trình duyệt web tối ưu cho người Việt tích hợp tải video và truy cập mạng xã hội",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "brave",
+      "name": "Brave Browser",
+      "category": "Trình duyệt Web",
+      "winget_id": "Brave.Brave",
+      "description": "Trình duyệt bảo mật cao tự động chặn quảng cáo và theo dõi",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "opera",
+      "name": "Opera Browser",
+      "category": "Trình duyệt Web",
+      "winget_id": "Opera.Opera",
+      "description": "Trình duyệt web tích hợp sẵn VPN miễn phí và trình nhắn tin",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "edge",
+      "name": "Microsoft Edge",
+      "category": "Trình duyệt Web",
+      "winget_id": "Microsoft.Edge",
+      "description": "Trình duyệt Chromium tối ưu mặc định trên Windows 10/11",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "7zip",
+      "name": "7-Zip",
+      "category": "Nén & Giải nén",
+      "winget_id": "7zip.7zip",
+      "description": "Công cụ nén và giải nén file mã nguồn mở miễn phí, hỗ trợ nhiều định dạng",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "winrar",
+      "name": "WinRAR",
+      "category": "Nén & Giải nén",
+      "winget_id": "RARLab.WinRAR",
+      "description": "Phần mềm nén và giải nén file RAR chuẩn công nghiệp",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Shareware"
+    },
+    {
+      "id": "bandizip",
+      "name": "Bandizip",
+      "category": "Nén & Giải nén",
+      "winget_id": "Bandisoft.Bandizip",
+      "description": "Trình giải nén siêu nhanh giao diện hiện đại hỗ trợ xem trước ảnh trong file nén",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí / Pro"
+    },
+    {
+      "id": "peazip",
+      "name": "PeaZip",
+      "category": "Nén & Giải nén",
+      "winget_id": "Giorgiotani.Peazip",
+      "description": "Trình nén và quản lý file mã nguồn mở hỗ trợ hơn 200 định dạng",
+      "silent_supported": true,
+      "requires_admin": false,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "foxit_reader",
+      "name": "Foxit PDF Reader",
+      "category": "Văn phòng & PDF",
+      "winget_id": "Foxit.FoxitReader",
+      "description": "Phần mềm đọc và chú thích tài liệu PDF tốc độ cao",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "adobe_reader",
+      "name": "Adobe Acrobat Reader",
+      "category": "Văn phòng & PDF",
+      "winget_id": "Adobe.Acrobat.Reader.64-bit",
+      "description": "Trình xem và in file PDF tiêu chuẩn từ Adobe",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "sumatra_pdf",
+      "name": "Sumatra PDF",
+      "category": "Văn phòng & PDF",
+      "winget_id": "KrzysztofKowalczyk.SumatraPDF",
+      "description": "Trình đọc PDF/ePub/MOBI siêu nhẹ khởi động tức thì",
+      "silent_supported": true,
+      "requires_admin": false,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "pdf24",
+      "name": "PDF24 Creator",
+      "category": "Văn phòng & PDF",
+      "winget_id": "geeksoftwareGmbH.PDF24Creator",
+      "description": "Bộ công cụ tạo, nén, gộp, cắt và chỉnh sửa file PDF miễn phí hoàn toàn",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "category": "Văn phòng & PDF",
+      "winget_id": "TheDocumentFoundation.LibreOffice",
+      "description": "Bộ ứng dụng văn phòng mã nguồn mở thay thế Microsoft Office",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "wps_office",
+      "name": "WPS Office",
+      "category": "Văn phòng & PDF",
+      "winget_id": "Kingsoft.WPSOffice",
+      "description": "Bộ ứng dụng văn phòng nhẹ tương thích cao với file Word, Excel, PowerPoint",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "onlyoffice",
+      "name": "ONLYOFFICE Desktop Editors",
+      "category": "Văn phòng & PDF",
+      "winget_id": "ONLYOFFICE.DesktopEditors",
+      "description": "Bộ chỉnh sửa văn phòng mã nguồn mở giao diện đẹp tương thích tốt với MS Office",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "zalo",
+      "name": "Zalo PC",
+      "category": "Liên lạc & Ghi chú",
+      "winget_id": "ZaloGroup.Zalo",
+      "description": "Ứng dụng nhắn tin và làm việc nhóm phổ biến nhất tại Việt Nam",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram Desktop",
+      "category": "Liên lạc & Ghi chú",
+      "winget_id": "Telegram.TelegramDesktop",
+      "description": "Ứng dụng nhắn tin bảo mật cao truyền tệp tin dung lượng lớn",
+      "silent_supported": true,
+      "requires_admin": false,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom Workplace",
+      "category": "Liên lạc & Ghi chú",
+      "winget_id": "Zoom.Zoom",
+      "description": "Nền tảng họp trực tuyến HD và giảng dạy từ xa",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "teams",
+      "name": "Microsoft Teams",
+      "category": "Liên lạc & Ghi chú",
+      "winget_id": "Microsoft.Teams",
+      "description": "Nền tảng cộng tác và hội họp doanh nghiệp của Microsoft",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "skype",
+      "name": "Skype",
+      "category": "Liên lạc & Ghi chú",
+      "winget_id": "Microsoft.Skype",
+      "description": "Ứng dụng gọi thoại và video quốc tế miễn phí",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "category": "Liên lạc & Ghi chú",
+      "winget_id": "Obsidian.Obsidian",
+      "description": "Ứng dụng ghi chú kiến thức cá nhân dạng liên kết Markdown lưu cục bộ",
+      "silent_supported": true,
+      "requires_admin": false,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "Liên lạc & Ghi chú",
+      "winget_id": "Notion.Notion",
+      "description": "Không gian làm việc quản lý công việc và tài liệu đám mây",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "vlc",
+      "name": "VLC Media Player",
+      "category": "Giải trí & Media",
+      "winget_id": "VideoLAN.VLC",
+      "description": "Trình phát nhạc và video mã nguồn mở hỗ trợ mọi định dạng tệp",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "potplayer",
+      "name": "PotPlayer",
+      "category": "Giải trí & Media",
+      "winget_id": "Kakao.PotPlayer",
+      "description": "Trình xem video chất lượng cao hỗ trợ nhiều định dạng phụ đề",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "klite_codec",
+      "name": "K-Lite Codec Pack Standard",
+      "category": "Giải trí & Media",
+      "winget_id": "CodecGuide.K-LiteCodecPack.Standard",
+      "description": "Bộ codec giải mã toàn diện cho phát video trên Windows",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "category": "Giải trí & Media",
+      "winget_id": "Spotify.Spotify",
+      "description": "Dịch vụ nghe nhạc và podcast trực tuyến hàng đầu",
+      "silent_supported": true,
+      "requires_admin": false,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "category": "Giải trí & Media",
+      "winget_id": "Audacity.Audacity",
+      "description": "Trình ghi âm và thu âm chỉnh sửa âm thanh đa kênh mã nguồn mở",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake",
+      "category": "Giải trí & Media",
+      "winget_id": "HandBrake.HandBrake",
+      "description": "Công cụ chuyển đổi định dạng video mã nguồn mở chất lượng cao",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "obs_studio",
+      "name": "OBS Studio",
+      "category": "Giải trí & Media",
+      "winget_id": "OBSProject.OBSStudio",
+      "description": "Phần mềm quay màn hình và phát trực tiếp (Stream) mã nguồn mở",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "category": "Thiết kế & Đồ họa",
+      "winget_id": "GIMP.GIMP",
+      "description": "Trình xử lý và chỉnh sửa ảnh đồ họa mã nguồn mở thay thế Photoshop",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape",
+      "category": "Thiết kế & Đồ họa",
+      "winget_id": "Inkscape.Inkscape",
+      "description": "Trình thiết kế đồ họa Vector mã nguồn mở thay thế Illustrator",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "category": "Thiết kế & Đồ họa",
+      "winget_id": "KDE.Krita",
+      "description": "Phần mềm vẽ tranh minh họa và hoạt hình kỹ thuật số chuyên nghiệp FOSS",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "paint_net",
+      "name": "Paint.NET",
+      "category": "Thiết kế & Đồ họa",
+      "winget_id": "dotPDN.PaintDotNet",
+      "description": "Trình chỉnh sửa ảnh nhanh nhẹ dễ dùng với nhiều hiệu ứng plugin",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "category": "Thiết kế & Đồ họa",
+      "winget_id": "BlenderFoundation.Blender",
+      "description": "Bộ phần mềm đồ họa và dựng hình 3D, VFX toàn diện hàng đầu mã nguồn mở",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "category": "Lập trình & Kỹ thuật",
+      "winget_id": "Microsoft.VisualStudioCode",
+      "description": "Trình soạn thảo mã nguồn và phát triển phần mềm phổ biến nhất",
+      "silent_supported": true,
+      "requires_admin": false,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "notepadplusplus",
+      "name": "Notepad++",
+      "category": "Lập trình & Kỹ thuật",
+      "winget_id": "Notepad++.Notepad++",
+      "description": "Trình soạn thảo văn bản và mã nguồn siêu nhẹ mở file cực nhanh",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "git",
+      "name": "Git for Windows",
+      "category": "Lập trình & Kỹ thuật",
+      "winget_id": "Git.Git",
+      "description": "Hệ thống quản lý phiên bản mã nguồn phân tán Git",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "github_desktop",
+      "name": "GitHub Desktop",
+      "category": "Lập trình & Kỹ thuật",
+      "winget_id": "GitHub.GitHubDesktop",
+      "description": "Giao diện quản lý dự án Git mã nguồn mở của GitHub",
+      "silent_supported": true,
+      "requires_admin": false,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "python",
+      "name": "Python 3.11",
+      "category": "Lập trình & Kỹ thuật",
+      "winget_id": "Python.Python.3.11",
+      "description": "Ngôn ngữ lập trình Python môi trường thời gian thực",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js LTS",
+      "category": "Lập trình & Kỹ thuật",
+      "winget_id": "OpenJS.NodeJS.LTS",
+      "description": "Môi trường thực thi JavaScript server runtime bản ổn định LTS",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "dbeaver",
+      "name": "DBeaver Community",
+      "category": "Lập trình & Kỹ thuật",
+      "winget_id": "dbeaver.dbeaver",
+      "description": "Công cụ quản trị và truy vấn cơ sở dữ liệu đa nền tảng (SQL, NoSQL)",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "category": "Lập trình & Kỹ thuật",
+      "winget_id": "Postman.Postman",
+      "description": "Nền tảng kiểm thử và phát triển API hàng đầu",
+      "silent_supported": true,
+      "requires_admin": false,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "windows_terminal",
+      "name": "Windows Terminal",
+      "category": "Lập trình & Kỹ thuật",
+      "winget_id": "Microsoft.WindowsTerminal",
+      "description": "Ứng dụng dòng lệnh hiện đại tích hợp PowerShell, CMD và WSL",
+      "silent_supported": true,
+      "requires_admin": false,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "hwinfo",
+      "name": "HWiNFO",
+      "category": "Sửa máy & Chẩn đoán",
+      "winget_id": "REALiX.HWiNFO",
+      "description": "Công cụ xem thông tin chi tiết phần cứng và nhiệt độ linh kiện chính xác",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "cpuz",
+      "name": "CPU-Z",
+      "category": "Sửa máy & Chẩn đoán",
+      "winget_id": "CPUID.CPU-Z",
+      "description": "Kiểm tra thông số chi tiết CPU, Mainboard, RAM",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "gpuz",
+      "name": "GPU-Z",
+      "category": "Sửa máy & Chẩn đoán",
+      "winget_id": "TechPowerUp.GPU-Z",
+      "description": "Kiểm tra thông số chi tiết và xung nhịp Card đồ họa GPU",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "hwmonitor",
+      "name": "HWMonitor",
+      "category": "Sửa máy & Chẩn đoán",
+      "winget_id": "CPUID.HWMonitor",
+      "description": "Giám sát điện áp, nhiệt độ và tốc độ quạt linh kiện",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "crystaldiskinfo",
+      "name": "CrystalDiskInfo",
+      "category": "Sửa máy & Chẩn đoán",
+      "winget_id": "CrystalDewWorld.CrystalDiskInfo",
+      "description": "Kiểm tra chỉ số sức khỏe ổ cứng SSD/HDD (SMART)",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "crystaldiskmark",
+      "name": "CrystalDiskMark",
+      "category": "Sửa máy & Chẩn đoán",
+      "winget_id": "CrystalDewWorld.CrystalDiskMark",
+      "description": "Đo tốc độ đọc và ghi ngẫu nhiên/tuần tự của ổ cứng",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "furmark",
+      "name": "FurMark",
+      "category": "Sửa máy & Chẩn đoán",
+      "winget_id": "Geeks3D.FurMark",
+      "description": "Công cụ stress test ép tải kiểm tra độ ổn định VGA Card màn hình",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "everything",
+      "name": "Voidtools Everything",
+      "category": "Hệ thống & Tiện ích",
+      "winget_id": "voidtools.Everything",
+      "description": "Tìm kiếm file và thư mục tức thì trên toàn bộ ổ đĩa Windows",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "powertoys",
+      "name": "Microsoft PowerToys",
+      "category": "Hệ thống & Tiện ích",
+      "winget_id": "Microsoft.PowerToys",
+      "description": "Bộ tiện ích mở rộng nâng cao năng suất dành cho Windows 10/11",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "treesize",
+      "name": "TreeSize Free",
+      "category": "Hệ thống & Tiện ích",
+      "winget_id": "JAMSoftware.TreeSize.Free",
+      "description": "Quét và phân tích trực quan dung lượng đĩa cứng theo thư mục",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "rufus",
+      "name": "Rufus",
+      "category": "Hệ thống & Tiện ích",
+      "winget_id": "Rufus.Rufus",
+      "description": "Công cụ tạo USB boot cài Win/Linux nhẹ và nhanh nhất",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "anydesk",
+      "name": "AnyDesk",
+      "category": "Mạng & Điều khiển",
+      "winget_id": "AnyDeskSoftwareGmbH.AnyDesk",
+      "description": "Phần mềm điều khiển máy tính từ xa nhanh mượt nhẹ",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí cá nhân"
+    },
+    {
+      "id": "rustdesk",
+      "name": "RustDesk",
+      "category": "Mạng & Điều khiển",
+      "winget_id": "RustDesk.RustDesk",
+      "description": "Phần mềm điều khiển máy tính từ xa mã nguồn mở an toàn",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "teamviewer",
+      "name": "TeamViewer",
+      "category": "Mạng & Điều khiển",
+      "winget_id": "TeamViewer.TeamViewer",
+      "description": "Giải pháp truy cập và điều khiển máy tính từ xa phổ biến",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí cá nhân"
+    },
+    {
+      "id": "ultraviewer",
+      "name": "UltraViewer",
+      "category": "Mạng & Điều khiển",
+      "winget_id": "UltraViewer.UltraViewer",
+      "description": "Phần mềm điều khiển máy tính từ xa Việt Nam hỗ trợ kỹ thuật nhanh",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "advanced_ip_scanner",
+      "name": "Advanced IP Scanner",
+      "category": "Mạng & Điều khiển",
+      "winget_id": "Famatech.AdvancedIPScanner",
+      "description": "Quét và phân tích các thiết bị đang hoạt động trong mạng LAN nhanh chóng",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Miễn phí"
+    },
+    {
+      "id": "wireshark",
+      "name": "Wireshark",
+      "category": "Mạng & Điều khiển",
+      "winget_id": "WiresharkFoundation.Wireshark",
+      "description": "Công cụ phân tích gói tin mạng chuyên sâu mã nguồn mở",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "putty",
+      "name": "PuTTY",
+      "category": "Mạng & Điều khiển",
+      "winget_id": "PuTTY.PuTTY",
+      "description": "Phần mềm kết nối SSH và Serial Terminal mã nguồn mở siêu nhẹ",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    },
+    {
+      "id": "winscp",
+      "name": "WinSCP",
+      "category": "Mạng & Điều khiển",
+      "winget_id": "WinSCP.WinSCP",
+      "description": "Trình truyền và quản lý tệp SFTP/FTP/SCP mã nguồn mở",
+      "silent_supported": true,
+      "requires_admin": true,
+      "license": "Mã nguồn mở"
+    }
+  ]
+}
